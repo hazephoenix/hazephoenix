@@ -1,22 +1,20 @@
-# Denis — AI Security, Deterministic QA & Revenue Telemetry Engineer
+# Denis — AI Security, Remote MCP & Revenue Telemetry Engineer
 
-Building zero-dependency security gates, Model Context Protocol (MCP) hardening tools, AI Search (`GEO` / `/llms.txt`) architectures, and privacy-safe Server-Side Meta CAPI pipelines (`UTC+7`, APAC / Global).
+Building zero-dependency security gates, Model Context Protocol (`Stdio` + `Streamable HTTP`) servers, AI Search (`GEO` / `/llms.txt` & `Schema.org JSON-LD`) architectures, DMARC alignment, and privacy-safe Server-Side Meta CAPI pipelines (`UTC+7`, APAC / Global).
 
----
-
-## Featured Open-Source Tools (2026)
-
-- **[`agent-gate` (`v2.5.0`)](https://github.com/hazephoenix/agent-gate)** — Zero-dependency Python 3.10+ CLI, **Stdio MCP Server**, and **Agent Skill** (`npx skills add hazephoenix/agent-gate`) catching Supabase RLS exposure (`CVE-2025-48757` with cross-migration folding), MCP tool-poisoning & TOFU `SHA-256` drift, unverified Stripe/Paddle webhooks, and pre-consent Meta Pixel leaks.
-- **[`apify-geo-capi-actors`](https://github.com/hazephoenix/apify-geo-capi-actors)** — Lightweight zero-proxy Apify Actors for AI Search Visibility (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt` & `Schema.org JSON-LD` generation) and frontend ad-telemetry / CAPI auditing.
+- **Web Storefront & Interactive Scanner:** [hazephoenix.github.io](https://hazephoenix.github.io/) · [agent-gate Browser Demo](https://hazephoenix.github.io/agent-gate/)
+- **Official Apify Store Profile (4 Live Cloud Actors):** [apify.com/agent-gate](https://apify.com/agent-gate)
 
 ---
 
-## Fixed-Scope 48-Hour B2B Engineering Sprints
+## Live Open-Source & Cloud Tools (2026)
 
-| Sprint | Scope | Turnaround |
-|---|---|---|
-| **AI Search Visibility (`GEO / llms.txt & Schema.org`)** | Selective AI crawler rules (`OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), production `/llms.txt` citation index, validated `Organization` / `MedicalClinic` JSON-LD & CI `noindex` regression guard | **24–48h** |
-| **Privacy-Safe Server-Side Meta CAPI** | Browser-to-server deterministic `event_id` deduplication, consent-mode gating, and sensitive healthcare/clinical URL payload scrubbing | **48h** |
-| **Supabase RLS, Payment Webhooks & Playwright E2E** | Least-privilege Postgres RLS hardening, Stripe/Paddle HMAC + SQLite/Postgres idempotency DLQ workers, and deterministic CI test gates | **48–72h** |
+- **[`agent-gate` (`v2.6.0`)](https://github.com/hazephoenix/agent-gate)** — Zero-dependency Python 3.10+ CLI (`uvx`), **Dual-Transport MCP Server**, and **Agent Skill** (`npx skills add hazephoenix/agent-gate`) catching Supabase RLS exposure (`CVE-2025-48757`), unrevoked `SECURITY DEFINER` dynamic SQL RPCs, MCP tool-poisoning, unverified Stripe/Paddle webhooks, and Meta CAPI leaks.
+- **[`agent-gate/agent-gate-mcp-server` (Apify Store)](https://apify.com/agent-gate/agent-gate-mcp-server)** — Hosted Standby Streamable-HTTP MCP Server (`/mcp`).
+- **[`agent-gate/ecom-capi-and-geo-lead-auditor` (Apify Store)](https://apify.com/agent-gate/ecom-capi-and-geo-lead-auditor)** — Zero-proxy Shopify & WooCommerce Meta CAPI, Ad Pixel & AI-Shopping Lead Qualifier.
+- **[`agent-gate/llms-txt-and-geo-schema-generator` (Apify Store)](https://apify.com/agent-gate/llms-txt-and-geo-schema-generator)** — Automated `/llms.txt` & `Schema.org JSON-LD` Builder.
+- **[`agent-gate/agent-gate-mcp-capi-rls-auditor` (Apify Store)](https://apify.com/agent-gate/agent-gate-mcp-capi-rls-auditor)** — 4-in-1 AI Visibility (`GPTBot`, `ClaudeBot`, `PerplexityBot`), Meta CAPI, MCP & Supabase OpenAPI Auditor.
 
-- **Direct Engineering Inquiries:** `guardeden@gmail.com`
+---
+
+- **Direct Engineering Inquiries (48h Fixed-Scope Sprints):** `guardeden@gmail.com`
